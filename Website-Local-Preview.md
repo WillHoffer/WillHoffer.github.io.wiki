@@ -22,3 +22,6 @@ localhost:4000
 For as long as the program is running, the website will be available, and any local changes will be updated. Errors in the website compilation will appear in the terminal, which can be useful for troubleshooting. 
 
 When you wish to stop serving the website, either close the terminal window or otherwise follow instructions to close it from the program. `Ctrl+C` entered into the terminal can close the program.
+
+## More Info
+See the quickstart guide for Jekyll [here](https://jekyllrb.com/docs/). Note that for a website without Jekyll, the preview functionality can be used. Simply run the command to create a new website, `jekyll new *directory in which to create the site*`. Note that if the folder already exists, you may need to add the argument `--force` which will cause the program to overwrite any files it needs to create in the process. Do not do this for a website that already uses Jekyll!
